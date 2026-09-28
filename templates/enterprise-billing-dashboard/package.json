@@ -1,0 +1,26 @@
+{
+  "name": "enterprise-billing-dashboard",
+  "version": "1.0.0",
+  "description": "Verdant Billing — premium SaaS finance and billing workspace. Light theme, brand #1D4533.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@poluru-labs/enterprise-design-system-wc": "^1.0.0",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1",
+    "vite": "^7.0.0",
+    "vitest": "^2.1.9"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
