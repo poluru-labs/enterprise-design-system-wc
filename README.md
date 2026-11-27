@@ -134,6 +134,19 @@ npm run storybook
 
 Open http://localhost:6006
 
+## Reference templates
+
+This repo also includes sample apps under [`templates/`](templates/) that consume the package:
+
+| Folder | What it shows |
+| --- | --- |
+| [`templates/enterprise-bi-dashboard`](templates/enterprise-bi-dashboard/) | BI workspace using `eds-*` tags |
+| [`templates/enterprise-billing-dashboard`](templates/enterprise-billing-dashboard/) | Billing / AR workspace |
+| [`templates/enterprise-banking-operations`](templates/enterprise-banking-operations/) | Payments and clearing |
+| [`templates/enterprise-claims-copilot`](templates/enterprise-claims-copilot/) | Claims / hospitality copilot |
+
+For the full set of standalone Vite templates, see [enterprise-web-components-templates](https://github.com/poluru-labs/enterprise-web-components-templates).
+
 ## Author
 
 **[Subrahmanyam Poluru](https://polurus.com)** 
